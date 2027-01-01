@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="nl" data-app="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem('color-scheme');
+      if (s === 'light' || s === 'dark') document.querySelector('meta[name="color-scheme"]').content = s;
+      var l = localStorage.getItem('ui-lang');
+      if (l === 'nl' || l === 'en') document.documentElement.lang = l;
+    } catch (e) {}
+  </script>
+  <title>Privacybeleid (AVG) | Exam Apps NL</title>
+  <meta name="description" content="Privacybeleid volgens de AVG/GDPR voor Inburgering KNM Oefenen, Auto Theorie Examen B 2027 en ECG Leren &amp; Medisch Rekenen. Nul tracking, geen advertenties, lokale opslag.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body
+  data-title-nl="Privacybeleid (AVG) | Exam Apps NL"
+  data-title-en="Privacy Policy (GDPR) | Exam Apps NL"
+>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link visually-hidden">
+      <span data-lang="nl">Ga naar inhoud</span>
+      <span data-lang="en">Skip to content</span>
+    </a>
+    <div class="container header-inner">
+      <a href="support.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" fill="var(--accent)"/>
+          <path d="M9 11h14M9 16h14M9 21h9" stroke="var(--on-accent)" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>Exam Apps NL</span>
+      </a>
+
+      <nav aria-label="Hoofd">
+        <ul class="nav-list" role="list">
+          <li><a href="privacy.html" aria-current="page"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+          <li><a href="support.html"><span data-lang="nl">Support &amp; Bronnen</span><span data-lang="en">Support &amp; Sources</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="ctrl-group" role="group" aria-label="Taal / Language">
+          <button type="button" class="ctrl-btn" data-set-lang="nl" aria-pressed="true">NL</button>
+          <button type="button" class="ctrl-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="ctrl-btn" data-theme-toggle aria-pressed="false" style="border: var(--border-w) solid var(--rand); border-radius: var(--radius-sm); background: var(--bg);">
+          <span class="theme-icon-to-dark">
+            <span aria-hidden="true">☾</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar donker thema</span><span data-lang="en">Switch to dark theme</span></span>
+          </span>
+          <span class="theme-icon-to-light">
+            <span aria-hidden="true">☀</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar licht thema</span><span data-lang="en">Switch to light theme</span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-first">
+      <div class="container stack-lg prose">
+        <div class="stack-sm">
+          <h1 id="main-content" tabindex="-1">
+            <span data-lang="nl">Privacybeleid (AVG)</span>
+            <span data-lang="en">Privacy Policy (GDPR)</span>
+          </h1>
+          <p class="footnote">
+            <span data-lang="nl">Laatst bijgewerkt: 31 december 2026 · Van toepassing op alle drie de apps (iOS en Android) en deze pagina.</span>
+            <span data-lang="en">Last updated: 31 December 2026 · Applies to all three apps (iOS and Android) and this page.</span>
+          </p>
+        </div>
+
+        <div class="notice">
+          <strong>
+            <span data-lang="nl">Kort samengevat: wij verzamelen, volgen en verkopen zelf geen persoonsgegevens.</span>
+            <span data-lang="en">In short: we do not directly collect, track, or sell personal data.</span>
+          </strong>
+          <span data-lang="nl"> Je antwoorden, slimme herhaalplanning en instellingen blijven uitsluitend op je eigen toestel; eventuele aankoopgeschiedenis wordt alleen door Apple of Google verwerkt om je ontgrendeling te activeren.</span>
+          <span data-lang="en"> Your answers, spaced-repetition schedule, and preferences remain exclusively on your own device; purchase history is processed solely by Apple or Google to verify your unlock.</span>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">1. Onder welke apps dit beleid valt</span>
+            <span data-lang="en">1. Scope of this policy</span>
+          </h2>
+          <table>
+            <caption class="visually-hidden">Overzicht apps en pakket-ID's</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span data-lang="nl">App</span><span data-lang="en">App</span></th>
+                <th scope="col"><span data-lang="nl">Bundle- / Package-ID</span><span data-lang="en">Bundle / Package ID</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span data-lang="nl">Inburgering KNM Oefenen</span><span data-lang="en">Dutch Civic Integration: KNM</span></td>
+                <td><code>com.moonstudios.knm</code></td>
+              </tr>
+              <tr>
+                <td><span data-lang="nl">Auto Theorie Examen B 2027</span><span data-lang="en">Dutch Driving Theory Exam B</span></td>
+                <td><code>com.moonstudios.drivingtheory</code></td>
+              </tr>
+              <tr>
+                <td><span data-lang="nl">ECG Leren &amp; Medisch Rekenen</span><span data-lang="en">ECG Rhythm &amp; Nursing Math</span></td>
+                <td><code>com.moonstudios.ecgdosage</code></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">2. Lokale opslag op je toestel</span>
+            <span data-lang="en">2. On-device storage only</span>
+          </h2>
+          <p class="muted">
+            <span data-lang="nl">Wanneer je oefent, slaat de app je voortgang (beantwoorde vragen, zekerheidskeuze, herhaalschema en toegankelijkheidsinstellingen) uitsluitend lokaal op je eigen apparaat op. Er is geen gebruikersaccount en er wordt geen oefendata naar onze servers verzonden.</span>
+            <span data-lang="en">When you practice, the app stores your progress (answered items, certainty ratings, review schedule, and accessibility preferences) exclusively on your own device. There is no user account and no study data is transmitted to our servers.</span>
+          </p>
+          <p class="muted">
+            <span data-lang="nl">Verwijder je de app of wis je de app-gegevens op je toestel, dan worden alle opgeslagen oefengegevens direct gewist. Op deze pagina worden alleen je gekozen taal (<code>ui-lang</code>) en licht/donker-voorkeur (<code>color-scheme</code>) lokaal in <code>localStorage</code> bewaard; er worden geen cookies geplaatst.</span>
+            <span data-lang="en">If you uninstall the app or clear its app data on your device, all stored practice records are deleted immediately. On this page, only your selected language (<code>ui-lang</code>) and theme override (<code>color-scheme</code>) are stored locally in <code>localStorage</code>; no cookies are set.</span>
+          </p>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">3. Geen tracking, geen advertenties en offline stemclips</span>
+            <span data-lang="en">3. Zero tracking, zero ads, and offline voice clips</span>
+          </h2>
+          <ul class="stack-sm muted">
+            <li><span data-lang="nl">Geen advertentienetwerken of advertentie-ID's (IDFA / AAID).</span><span data-lang="en">No advertising networks or advertising identifiers (IDFA / AAID).</span></li>
+            <li><span data-lang="nl">Geen analytics-, crash-tracking- of gedragsprofiel-SDK's van derden.</span><span data-lang="en">No third-party analytics, behavioral profiling, or tracking SDKs.</span></li>
+            <li><span data-lang="nl">Voorgelezen stemclips zitten direct in de app gebundeld en spelen volledig offline af. Als er een systeemstem als reserve wordt gebruikt, draait die volledig lokaal op je toestel; er wordt geen tekst naar een externe spraakserver gestuurd.</span><span data-lang="en">Spoken voice clips are bundled inside the app and play completely offline. If a system voice fallback is used, it runs locally on your device; no text is sent to any external speech server.</span></li>
+          </ul>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">4. Aankopen en abonnementen via Apple App Store en Google Play</span>
+            <span data-lang="en">4. In-app purchases and subscriptions via Apple App Store and Google Play</span>
+          </h2>
+          <p class="muted">
+            <span data-lang="nl">Eenmalige aankopen (KNM, Auto Theorie B en de eenmalige optie van ECG) en het optionele jaarabonnement van ECG Leren &amp; Medisch Rekenen worden volledig verwerkt door Apple (App Store) of Google (Google Play). Wij ontvangen nooit je bankrekeningnummer, betaalkaartgegevens, naam of woonadres; de app controleert alleen op je toestel via Apple of Google of je toegang actief is.</span>
+            <span data-lang="en">One-time purchases (KNM, Driving Theory B, and the one-time ECG option) and the optional yearly subscription in ECG Rhythm &amp; Nursing Math are processed entirely by Apple (App Store) or Google (Google Play). We never receive your payment card, bank details, name, or billing address; the app only verifies purchase entitlement on device through Apple or Google.</span>
+          </p>
+          <p class="muted">
+            <span data-lang="nl">Voor iOS-aankopen en het jaarabonnement geldt de standaard gebruikersovereenkomst van Apple: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>.</span>
+            <span data-lang="en">For iOS purchases and the yearly subscription, Apple's standard terms apply: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>.</span>
+          </p>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">5. Contact via e-mail en jouw AVG-rechten</span>
+            <span data-lang="en">5. Support emails and your GDPR rights</span>
+          </h2>
+          <p class="muted">
+            <span data-lang="nl">Alleen als je ons zelf een support-e-mail stuurt (<a href="mailto:leneke.van.kranenburg@gmail.com">leneke.van.kranenburg@gmail.com</a>), ontvangen we je e-mailadres en je bericht om je vraag te beantwoorden. We gebruiken die e-mail voor niets anders en verwijderen supportcorrespondentie uiterlijk 90 dagen na afhandeling, tenzij een wettelijke bewaarplicht geldt.</span>
+            <span data-lang="en">Only if you voluntarily email support (<a href="mailto:leneke.van.kranenburg@gmail.com">leneke.van.kranenburg@gmail.com</a>) do we receive your email address and message to answer your inquiry. We use it for nothing else and delete support emails within 90 days after resolution unless retention is legally required.</span>
+          </p>
+          <p class="muted">
+            <span data-lang="nl">Op grond van de Algemene Verordening Gegevensbescherming (AVG) heb je recht op inzage, rectificatie, verwijdering en beperking van eventuele persoonsgegevens die je per e-mail met ons deelde, en het recht om een klacht in te dienen bij de Autoriteit Persoonsgegevens.</span>
+            <span data-lang="en">Under the General Data Protection Regulation (GDPR), you have the right to access, rectify, erase, or restrict any personal data you shared via support email, as well as the right to lodge a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).</span>
+          </p>
+        </div>
+
+        <div class="stack">
+          <h2>
+            <span data-lang="nl">6. Geen patiëntgegevens in ECG Leren &amp; Medisch Rekenen</span>
+            <span data-lang="en">6. No patient data in ECG Rhythm &amp; Nursing Math</span>
+          </h2>
+          <p class="muted">
+            <span data-lang="nl">ECG Leren &amp; Medisch Rekenen is uitsluitend bedoeld om te leren. De app heeft geen invoerveld voor patiëntgegevens, gewicht of echte doseringen en mag nooit worden gebruikt bij de zorg voor patiënten.</span>
+            <span data-lang="en">ECG Rhythm &amp; Nursing Math is strictly for learning. The app has no input fields for patient details, body weight, or clinical doses and must never be used in patient care.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="stack-sm">
+        <strong>Exam Apps NL</strong>
+        <p class="footnote">
+          <span data-lang="nl">Onafhankelijke oefenapps. Niet verbonden aan DUO, het CBR of zorginstellingen.</span>
+          <span data-lang="en">Independent study apps. Not affiliated with DUO, the CBR, or any healthcare institution.</span>
+        </p>
+      </div>
+      <div>
+        <strong class="footnote"><span data-lang="nl">Informatie</span><span data-lang="en">Information</span></strong>
+        <ul class="footer-links" role="list">
+          <li><a href="support.html"><span data-lang="nl">Support, FAQ &amp; Bronnen</span><span data-lang="en">Support, FAQ &amp; Attributions</span></a></li>
+          <li><a href="privacy.html" aria-current="page"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

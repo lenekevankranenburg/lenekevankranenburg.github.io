@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="nl" data-app="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem('color-scheme');
+      if (s === 'light' || s === 'dark') document.querySelector('meta[name="color-scheme"]').content = s;
+      var l = localStorage.getItem('ui-lang');
+      if (l === 'nl' || l === 'en') document.documentElement.lang = l;
+    } catch (e) {}
+  </script>
+  <title>Exam Apps NL | Oefenapps voor iOS &amp; Android</title>
+  <meta name="description" content="Onafhankelijke oefenapps zonder advertenties en zonder tracking: Inburgering KNM Oefenen, Auto Theorie Examen B 2027 en ECG Leren &amp; Medisch Rekenen.">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body
+  data-title-nl="Exam Apps NL | Oefenapps voor iOS &amp; Android"
+  data-title-en="Exam Apps NL | Study Apps for iOS &amp; Android"
+>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link visually-hidden">
+      <span data-lang="nl">Ga naar inhoud</span>
+      <span data-lang="en">Skip to content</span>
+    </a>
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-current="page">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" fill="var(--accent)"/>
+          <path d="M9 11h14M9 16h14M9 21h9" stroke="var(--on-accent)" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>Exam Apps NL</span>
+      </a>
+
+      <nav aria-label="Hoofd">
+        <ul class="nav-list" role="list">
+          <li><a href="privacy.html"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+          <li><a href="support.html"><span data-lang="nl">Support &amp; Bronnen</span><span data-lang="en">Support &amp; Sources</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="ctrl-group" role="group" aria-label="Taal / Language">
+          <button type="button" class="ctrl-btn" data-set-lang="nl" aria-pressed="true">NL</button>
+          <button type="button" class="ctrl-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="ctrl-btn" data-theme-toggle aria-pressed="false" style="border: var(--border-w) solid var(--rand); border-radius: var(--radius-sm); background: var(--bg);">
+          <span class="theme-icon-to-dark">
+            <span aria-hidden="true">☾</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar donker thema</span><span data-lang="en">Switch to dark theme</span></span>
+          </span>
+          <span class="theme-icon-to-light">
+            <span aria-hidden="true">☀</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar licht thema</span><span data-lang="en">Switch to light theme</span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-first">
+      <div class="container stack-lg">
+        <div class="stack-sm prose">
+          <h1 id="main-content" tabindex="-1">
+            <span data-lang="nl">Rustige oefenapps voor Nederlandse examens</span>
+            <span data-lang="en">Calm practice apps for Dutch exams</span>
+          </h1>
+          <p class="lead">
+            <span data-lang="nl">Drie onafhankelijke studie-apps voor iOS en Android met offline voorgelezen uitleg, controleerbare bronnen, nul advertenties en lokale opslag op je eigen toestel.</span>
+            <span data-lang="en">Three independent study apps for iOS and Android with offline spoken explanations, verifiable sources, zero ads, and on-device storage only.</span>
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="panel stack-sm">
+            <h2>
+              <span data-lang="nl">Inburgering KNM Oefenen</span>
+              <span data-lang="en">Dutch Civic Integration: KNM</span>
+            </h2>
+            <p class="muted">
+              <span data-lang="nl">Oefen alle acht KNM-thema's in echt Nederlands met Engelse uitleg onder je duim, herkenbare Nederlandse brieven en gebundelde Nederlandse stemmen.</span>
+              <span data-lang="en">Practice all eight Dutch society themes in authentic Dutch with press-and-hold English help, realistic Dutch letters, and bundled spoken voices.</span>
+            </p>
+            <p class="footnote"><code>com.moonstudios.knm</code></p>
+          </article>
+
+          <article class="panel stack-sm">
+            <h2>
+              <span data-lang="nl">Auto Theorie Examen B 2027</span>
+              <span data-lang="en">Dutch Driving Theory Exam B</span>
+            </h2>
+            <p class="muted">
+              <span data-lang="nl">Speelbare Nederlandse kruispunten met auto, fietser, tram en voetganger, RVV 1990-uitleg per regel en een getimed proefexamen.</span>
+              <span data-lang="en">Playable Dutch intersections with car, cyclist, tram, and pedestrian, RVV 1990 rule citations, and a timed mock exam in Dutch and English.</span>
+            </p>
+            <p class="footnote"><code>com.moonstudios.drivingtheory</code></p>
+          </article>
+
+          <article class="panel stack-sm">
+            <h2>
+              <span data-lang="nl">ECG Leren &amp; Medisch Rekenen</span>
+              <span data-lang="en">ECG Rhythm &amp; Nursing Math</span>
+            </h2>
+            <p class="muted">
+              <span data-lang="nl">Echte geanonimiseerde ECG-stroken met digitale passer en voelbaar ritme, plus verzonnen rekenoefeningen met interactieve spuit. Alleen om te leren.</span>
+              <span data-lang="en">Anonymized open-research ECG strips with digital calipers and tactile pulse, plus fictional nursing math drills with an interactive syringe. For learning only.</span>
+            </p>
+            <p class="footnote"><code>com.moonstudios.ecgdosage</code></p>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel stack-sm">
+            <h2><span data-lang="nl">Support, FAQ &amp; Bronnen</span><span data-lang="en">Support, FAQ &amp; Attributions</span></h2>
+            <p class="muted">
+              <span data-lang="nl">Hulp bij het herstellen van aankopen, veelgestelde vragen en alle wettelijke en wetenschappelijke bronvermeldingen.</span>
+              <span data-lang="en">Help restoring purchases, frequently asked questions, and complete legal and scientific dataset attributions.</span>
+            </p>
+            <p><a href="support.html" class="btn btn-primary"><span data-lang="nl">Open Support &amp; Bronnen</span><span data-lang="en">Open Support &amp; Sources</span></a></p>
+          </div>
+
+          <div class="panel stack-sm">
+            <h2><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></h2>
+            <p class="muted">
+              <span data-lang="nl">Geen accounts, geen tracking en geen advertentie-SDK's. Alle oefenvoortgang blijft uitsluitend op je eigen toestel.</span>
+              <span data-lang="en">No accounts, no tracking, and no advertising SDKs. All practice progress stays exclusively on your own device.</span>
+            </p>
+            <p><a href="privacy.html" class="btn btn-primary"><span data-lang="nl">Lees Privacybeleid</span><span data-lang="en">Read Privacy Policy</span></a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="stack-sm">
+        <strong>Exam Apps NL</strong>
+        <p class="footnote">
+          <span data-lang="nl">Onafhankelijke oefenapps. Niet verbonden aan DUO, het CBR of zorginstellingen.</span>
+          <span data-lang="en">Independent study apps. Not affiliated with DUO, the CBR, or any healthcare institution.</span>
+        </p>
+      </div>
+      <div>
+        <strong class="footnote"><span data-lang="nl">Informatie</span><span data-lang="en">Information</span></strong>
+        <ul class="footer-links" role="list">
+          <li><a href="support.html"><span data-lang="nl">Support, FAQ &amp; Bronnen</span><span data-lang="en">Support, FAQ &amp; Attributions</span></a></li>
+          <li><a href="privacy.html"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
