@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="nl" data-app="hub">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var s = localStorage.getItem('color-scheme');
+      if (s === 'light' || s === 'dark') document.querySelector('meta[name="color-scheme"]').content = s;
+      var l = localStorage.getItem('ui-lang');
+      if (l === 'nl' || l === 'en') document.documentElement.lang = l;
+    } catch (e) {}
+  </script>
+  <title>Support, FAQ &amp; Bronvermeldingen | Exam Apps NL</title>
+  <meta name="description" content="Hulp, veelgestelde vragen, aankoop herstellen op iOS en Android, toegankelijkheid en volledige open-data en wettelijke bronvermeldingen (PTB-XL 1.0.3, LUDB 1.0.1, RVV 1990, Staatscourant KNM).">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body
+  data-title-nl="Support, FAQ &amp; Bronvermeldingen | Exam Apps NL"
+  data-title-en="Support, FAQ &amp; Attributions | Exam Apps NL"
+>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link visually-hidden">
+      <span data-lang="nl">Ga naar inhoud</span>
+      <span data-lang="en">Skip to content</span>
+    </a>
+    <div class="container header-inner">
+      <a href="support.html" class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" fill="var(--accent)"/>
+          <path d="M9 11h14M9 16h14M9 21h9" stroke="var(--on-accent)" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>Exam Apps NL</span>
+      </a>
+
+      <nav aria-label="Hoofd">
+        <ul class="nav-list" role="list">
+          <li><a href="privacy.html"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+          <li><a href="support.html" aria-current="page"><span data-lang="nl">Support &amp; Bronnen</span><span data-lang="en">Support &amp; Sources</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="ctrl-group" role="group" aria-label="Taal / Language">
+          <button type="button" class="ctrl-btn" data-set-lang="nl" aria-pressed="true">NL</button>
+          <button type="button" class="ctrl-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="ctrl-btn" data-theme-toggle aria-pressed="false" style="border: var(--border-w) solid var(--rand); border-radius: var(--radius-sm); background: var(--bg);">
+          <span class="theme-icon-to-dark">
+            <span aria-hidden="true">☾</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar donker thema</span><span data-lang="en">Switch to dark theme</span></span>
+          </span>
+          <span class="theme-icon-to-light">
+            <span aria-hidden="true">☀</span>
+            <span class="visually-hidden"><span data-lang="nl">Schakel naar licht thema</span><span data-lang="en">Switch to light theme</span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-first">
+      <div class="container stack-lg">
+        <div class="stack-sm prose">
+          <h1 id="main-content" tabindex="-1">
+            <span data-lang="nl">Support, veelgestelde vragen en bronnen</span>
+            <span data-lang="en">Support, frequently asked questions &amp; attributions</span>
+          </h1>
+          <p class="lead">
+            <span data-lang="nl">Vraag over een app op iOS of Android, fout gevonden in een vraag of bron, of hulp nodig bij het herstellen van een aankoop? Mail naar <a href="mailto:leneke.van.kranenburg@gmail.com">leneke.van.kranenburg@gmail.com</a>.</span>
+            <span data-lang="en">Question about an app on iOS or Android, spotted an error in a question or citation, or need help restoring a purchase? Email <a href="mailto:leneke.van.kranenburg@gmail.com">leneke.van.kranenburg@gmail.com</a>.</span>
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="panel stack-sm">
+            <h2><span data-lang="nl">Contact &amp; foutmelding</span><span data-lang="en">Contact &amp; reporting errors</span></h2>
+            <p class="muted">
+              <span data-lang="nl">Vermeld bij vragen over een specifieke oefenvraag graag de app-naam, je platform (iOS of Android) en het bronnummer onderaan de uitleg. Wij reageren doorgaans binnen twee werkdagen.</span>
+              <span data-lang="en">When reporting an issue in a specific practice question, please mention the app name, platform (iOS or Android), and the source reference shown below the explanation. We typically respond within two business days.</span>
+            </p>
+            <p><a href="mailto:leneke.van.kranenburg@gmail.com" class="btn btn-primary">leneke.van.kranenburg@gmail.com</a></p>
+          </div>
+
+          <div class="panel stack-sm">
+            <h2><span data-lang="nl">Onafhankelijkheid &amp; onderwijsdoel</span><span data-lang="en">Independence &amp; educational scope</span></h2>
+            <p class="muted">
+              <span data-lang="nl">Onafhankelijke oefenapps. Niet verbonden aan DUO, het CBR of zorginstellingen.</span>
+              <span data-lang="en">Independent study apps. Not affiliated with DUO, the CBR, or any healthcare institution.</span>
+            </p>
+            <p class="muted">
+              <span data-lang="nl">ECG Leren &amp; Medisch Rekenen: alleen om te leren. Gebruik deze app niet bij de zorg voor patiënten.</span>
+              <span data-lang="en">ECG Rhythm &amp; Nursing Math: for learning only. Do not use this app in patient care.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container stack-lg prose">
+        <h2>
+          <span data-lang="nl">Veelgestelde vragen</span>
+          <span data-lang="en">Frequently asked questions</span>
+        </h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>
+              <span data-lang="nl">Hoe herstel ik mijn aankoop op een nieuwe telefoon (iOS of Android)?</span>
+              <span data-lang="en">How do I restore my purchase on a new phone (iOS or Android)?</span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                <span data-lang="nl">Open de app, ga naar het ontgrendelscherm of naar Instellingen en tik op <strong>Aankoop herstellen</strong>. Zorg dat je bent ingelogd met dezelfde Apple Account (iOS) of hetzelfde Google-account in Google Play (Android) waarmee je hebt betaald.</span>
+                <span data-lang="en">Open the app, go to the unlock screen or Settings, and tap <strong>Restore purchase</strong>. Make sure you are signed into the same Apple Account (iOS) or Google account in Google Play (Android) used for the original purchase.</span>
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="nl">Hoe zeg ik de jaaroptie van ECG op of vraag ik een terugbetaling aan?</span>
+              <span data-lang="en">How do I cancel the yearly ECG option or request a refund?</span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                <span data-lang="nl">Alle betalingen en verlengingen lopen direct via Apple of Google. Op iOS beheer je abonnementen onder Instellingen &gt; Apple Account &gt; Abonnementen (terugbetaling via <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">reportaproblem.apple.com</a>; gebruiksvoorwaarden: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>). Op Android beheer je abonnementen via Google Play &gt; Betalingen en abonnementen. KNM en Auto Theorie B zijn eenmalige betalingen zonder abonnement.</span>
+                <span data-lang="en">All payments and renewals are managed directly by Apple or Google. On iOS, manage subscriptions under Settings &gt; Apple Account &gt; Subscriptions (refunds via <a href="https://reportaproblem.apple.com/" rel="noopener noreferrer">reportaproblem.apple.com</a>; terms: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>). On Android, open Google Play &gt; Payments &amp; subscriptions. KNM and Driving Theory B are one-time purchases with no subscription.</span>
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="nl">Werken de apps offline?</span>
+              <span data-lang="en">Do the apps work offline?</span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                <span data-lang="nl">Ja. Alle oefenvragen, voorgelezen stemclips, Nederlandse brieven, kruispunten en ECG-stroken zitten gebundeld in de app en werken zonder internetverbinding. Internet is alleen nodig om externe brondocumenten te openen, een aankoop te doen of te herstellen, of een actief jaarabonnement periodiek bij Apple of Google te controleren.</span>
+                <span data-lang="en">Yes. All practice questions, spoken voice clips, Dutch letters, intersections, and ECG strips are bundled inside the app and work without an internet connection. Internet is only needed to open external source links, make or restore a purchase, or periodically verify an active yearly subscription with Apple or Google.</span>
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="nl">Hoe werken de voorleesstemmen en het spreektempo?</span>
+              <span data-lang="en">How do the spoken voices and playback speed work?</span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                <span data-lang="nl">Alle drie de apps bevatten vooraf opgenomen, gebundelde stemclips die direct offline afspelen. In Instellingen kun je je stem (Sanne of Bram in KNM) en het spreektempo aanpassen. Alleen als een losse clip niet beschikbaar is, valt de app terug op de lokale systeemstem van iOS of Android.</span>
+                <span data-lang="en">All three apps include pre-recorded, bundled voice clips that play offline right away. In Settings you can adjust the voice (Sanne or Bram in KNM) and playback speed. Only if a clip is unavailable does the app fall back to your local iOS or Android system voice.</span>
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-lang="nl">Hoe werken de apps met schermlezers, grote tekst en minder beweging?</span>
+              <span data-lang="en">How do the apps support screen readers, large text, and reduced motion?</span>
+            </summary>
+            <div class="faq-body">
+              <p>
+                <span data-lang="nl">Elk sleep- of vasthoudgebaar heeft een directe knoppenvariant (<code>Engels</code>-knop, losse nummerknoppen bij kruispunten, <code>◂ 1 ruitje</code> / <code>1 ruitje ▸</code> bij de ECG-passer, en <code>− / +</code> bij de spuit). VoiceOver, TalkBack, grote tekst tot de maximale systeemgrootte, verhoogd contrast en verminderde beweging worden volledig ondersteund.</span>
+                <span data-lang="en">Every drag or press-and-hold interaction has a button alternative (<code>Engels</code> toggle, road-user order buttons, <code>◂ 1 square</code> / <code>1 square ▸</code> on the ECG calipers, and <code>− / +</code> on the syringe). VoiceOver, TalkBack, maximum system font sizes, increased contrast, and reduced motion are supported throughout.</span>
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open-Data & Legal Attributions -->
+    <section class="section" id="attributions">
+      <div class="container stack-lg">
+        <div class="stack-sm prose">
+          <h2>
+            <span data-lang="nl">Open-data licenties en wettelijke bronvermeldingen</span>
+            <span data-lang="en">Open-data licenses &amp; legal attributions</span>
+          </h2>
+          <p class="muted">
+            <span data-lang="nl">Alle drie de apps bouwen op controleerbare wetgeving, gepubliceerde eindtermen en open wetenschappelijke datasets met volledige naamsvermelding. De ECG-stroken zijn bewerkte enkele-afleiding fragmenten (uitgesneden, waar nodig hermonstert en voorzien van leerannotaties).</span>
+            <span data-lang="en">All three apps are built on verifiable public legislation, published curriculum objectives, and open scientific datasets with full attribution. The ECG strips are adapted single-channel excerpts (trimmed, resampled where needed, and annotated for teaching).</span>
+          </p>
+        </div>
+
+        <div class="panel" style="overflow-x:auto;">
+          <table>
+            <caption class="visually-hidden">Bronvermeldingen en licenties voor alle drie de apps</caption>
+            <thead>
+              <tr>
+                <th scope="col"><span data-lang="nl">Bron</span><span data-lang="en">Source</span></th>
+                <th scope="col"><span data-lang="nl">Gebruikt in</span><span data-lang="en">Used in</span></th>
+                <th scope="col"><span data-lang="nl">Licentie / Naamsvermelding</span><span data-lang="en">License / Attribution</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>PTB-XL 1.0.3</strong><br>
+                  <span class="footnote">Wagner P., Strodthoff N., Bousseljot R., Samek W., Schaeffter T.: <em>PTB-XL, a large publicly available electrocardiography dataset</em>, PhysioNet.</span><br>
+                  <a href="https://physionet.org/content/ptb-xl/1.0.3/" rel="noopener noreferrer">physionet.org/content/ptb-xl/1.0.3/</a>
+                </td>
+                <td>ECG Leren &amp; Medisch Rekenen</td>
+                <td><strong><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a></strong><br><span class="footnote">Naamsvermelding verplicht / Attribution required.</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>LUDB 1.0.1</strong><br>
+                  <span class="footnote">Kalyakulina A., Yusipov I., Moskalenko V., Nikolskiy A., Kozlov A., Kosonogov K., Zolotykh N., Ivanchenko M.: <em>Lobachevsky University Electrocardiography Database</em>, PhysioNet.</span><br>
+                  <a href="https://physionet.org/content/ludb/1.0.1/" rel="noopener noreferrer">physionet.org/content/ludb/1.0.1/</a>
+                </td>
+                <td>ECG Leren &amp; Medisch Rekenen</td>
+                <td><strong><a href="https://opendatacommons.org/licenses/by/1-0/" rel="noopener noreferrer">ODC-By 1.0</a></strong><br><span class="footnote">Open Data Commons Attribution License 1.0.</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>MIT-BIH Arrhythmia Database 1.0.0</strong><br>
+                  <span class="footnote">Moody G.B., Mark R.G.: <em>The impact of the MIT-BIH Arrhythmia Database</em>, PhysioNet.</span><br>
+                  <a href="https://physionet.org/content/mitdb/1.0.0/" rel="noopener noreferrer">physionet.org/content/mitdb/1.0.0/</a>
+                </td>
+                <td>ECG Leren &amp; Medisch Rekenen</td>
+                <td><strong><a href="https://opendatacommons.org/licenses/by/1-0/" rel="noopener noreferrer">ODC-By 1.0</a></strong><br><span class="footnote">Open Data Commons Attribution License 1.0.</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>MIT-BIH Malignant Ventricular Ectopy Database 1.0.0</strong><br>
+                  <span class="footnote">Greenwald S.D.: <em>The Development and Analysis of a Ventricular Fibrillation Detector</em>, PhysioNet.</span><br>
+                  <a href="https://physionet.org/content/vfdb/1.0.0/" rel="noopener noreferrer">physionet.org/content/vfdb/1.0.0/</a>
+                </td>
+                <td>ECG Leren &amp; Medisch Rekenen</td>
+                <td><strong><a href="https://opendatacommons.org/licenses/by/1-0/" rel="noopener noreferrer">ODC-By 1.0</a></strong><br><span class="footnote">Open Data Commons Attribution License 1.0.</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Wetten.nl: RVV 1990, WVW 1994 &amp; Regeling voertuigen</strong><br>
+                  <span class="footnote">Reglement verkeersregels en verkeerstekens 1990 (<code>BWBR0004825</code>), Wegenverkeerswet 1994 (<code>BWBR0006622</code>), Regeling voertuigen (<code>BWBR0025798</code>).</span><br>
+                  <a href="https://wetten.overheid.nl/BWBR0004825" rel="noopener noreferrer">wetten.overheid.nl/BWBR0004825</a>
+                </td>
+                <td>Auto Theorie Examen B 2027</td>
+                <td><span data-lang="nl">Geen auteursrecht (Auteurswet art. 11)</span><span data-lang="en">No copyright (Dutch Copyright Act art. 11)</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Staatscourant KNM (Stcrt. 2024, 15802)</strong><br>
+                  <span class="footnote">Minister van SZW: <em>Examenprogramma Kennis van de Nederlandse Maatschappij (eindtermen per 1 juli 2025)</em>, aangevuld met wetten.overheid.nl (Grondwet, Awb, Wet BRP, Leerplichtwet 1969, BW Boek 1 &amp; 7, WPO) en Rijksoverheid.nl / Huurcommissie.nl teksten.</span><br>
+                  <a href="https://zoek.officielebekendmakingen.nl/stcrt-2024-15802.html" rel="noopener noreferrer">officielebekendmakingen.nl/stcrt-2024-15802</a>
+                </td>
+                <td>Inburgering KNM Oefenen</td>
+                <td><span data-lang="nl">Geen auteursrecht (Auteurswet art. 11) · CC0 1.0 voor Rijksoverheid-teksten</span><span data-lang="en">No copyright (Dutch Copyright Act art. 11) · CC0 1.0 for Rijksoverheid texts</span></td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Open RN / Phoenix College Nursing: Dimensional Analysis</strong><br>
+                  <span class="footnote"><em>College Mathematics Review for Nursing Students: Dimensional Analysis</em> (Maricopa Open Digital Press).</span><br>
+                  <a href="https://open.maricopa.edu/nursingcollegemath/chapter/dimensional-analysis/" rel="noopener noreferrer">open.maricopa.edu/nursingcollegemath/</a>
+                </td>
+                <td>ECG Leren &amp; Medisch Rekenen</td>
+                <td><strong><a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a></strong><br><span class="footnote">Naamsvermelding verplicht / Attribution required.</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="stack-sm">
+        <strong>Exam Apps NL</strong>
+        <p class="footnote">
+          <span data-lang="nl">Onafhankelijke oefenapps. Niet verbonden aan DUO, het CBR of zorginstellingen.</span>
+          <span data-lang="en">Independent study apps. Not affiliated with DUO, the CBR, or any healthcare institution.</span>
+        </p>
+      </div>
+      <div>
+        <strong class="footnote"><span data-lang="nl">Informatie</span><span data-lang="en">Information</span></strong>
+        <ul class="footer-links" role="list">
+          <li><a href="support.html" aria-current="page"><span data-lang="nl">Support, FAQ &amp; Bronnen</span><span data-lang="en">Support, FAQ &amp; Attributions</span></a></li>
+          <li><a href="privacy.html"><span data-lang="nl">Privacybeleid (AVG)</span><span data-lang="en">Privacy Policy (GDPR)</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
